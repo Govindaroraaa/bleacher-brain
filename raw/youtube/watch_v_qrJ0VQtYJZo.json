@@ -1,0 +1,19 @@
+{
+  "ref": {
+    "source": "yt-bleacher",
+    "id": "watch?v=qrJ0VQtYJZo"
+  },
+  "permalink": "https://www.youtube.com/watch?v=qrJ0VQtYJZo",
+  "ts": "2018-12-03T22:11:15.000Z",
+  "author": "SF Metrics Meetup",
+  "text": "Jory Ruscio: Data Analytics at Bleacher Report. A Whole New Ball Game\n\nIn five years, Bleacher Report went from a small start-up to a Turner Sports property and is currently the second most trafficked US sports website, only behind ESPN. Their tremendous growth is due in part to their focus on analytics and making data-driven decisions. At over 80 million unique visitors a month, they found that traditional solutions would not scale to satisfy their long-term storage and real-time analytics requirements. In this session, Jory Ruscio, a Senior Software Engineer at Bleacher Report, covers how they integrated several AWS technologies (e.g. DynamoDB, Redshift and EMR) into their data-analytics pipeline to provide a robust and cost-effective solution that enables them to better personalize the user experience for their sports media platform.",
+  "meta": {
+    "platform": "youtube",
+    "order": "2018-12-03T22:11:15.000Z#qrJ0VQtYJZo",
+    "url": "https://www.youtube.com/watch?v=qrJ0VQtYJZo",
+    "channel": "SF Metrics Meetup",
+    "channelId": "UC--cwE6sVcg9tC2ELsi1OsA",
+    "views": 102,
+    "durationSec": 1637
+  }
+}
