@@ -1,0 +1,4 @@
+# Personalization
+
+## Facts
+- After the February 2025 update, Android reviewers said followed teams and their scores were no longer prioritized or were harder to find, and some saw content for sports they had not selected. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-01.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-05.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-19.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-24.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-38.txt) <!-- fact:f_8d21df56e053 kind:fact -->

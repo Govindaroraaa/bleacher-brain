@@ -1,0 +1,5 @@
+# Channels
+
+## Facts
+- Bleacher Report developer replies direct users with app problems to the help center at support.bleacherreport.com. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-25.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-47.txt) <!-- fact:f_b8875c66dcdc kind:fact -->
+- Bleacher Report developer replies direct users with notification problems to the form at https://bleacherreport.zendesk.com/hc/en-us/requests/new?ticket_form_id=39504763500819. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-29.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-33.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-03-12.txt) <!-- fact:f_56653512f7e9 kind:fact -->

@@ -1,0 +1,4 @@
+# Stability
+
+## Facts
+- After the February 2025 update, Android reviewers reported that the app failed to open or load, froze, crashed or showed "Something went wrong" errors. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-06.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-09.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-29.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-02-45.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/appreviews/play-us-2025-03-01.txt) <!-- fact:f_24b00acbf97e kind:fact -->
