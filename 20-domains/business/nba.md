@@ -1,0 +1,6 @@
+# Nba
+
+## Facts
+- Announced 2024-11-18, the expanded WBD–NBA agreement gives WBD a global license for NBA content, with expanded global content and highlight rights for TNT Sports, Bleacher Report and House of Highlights. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/business/2024-11-nba-wbd-nba-agreement-expand-partnership.txt) <!-- fact:f_ab15fdfdc77c kind:decision -->
+- Under the 2024 agreement, the NBA will create a section of its digital products featuring basketball content produced by B/R, House of Highlights and TNT Sports. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/business/2024-11-nba-wbd-nba-agreement-expand-partnership.txt) <!-- fact:f_470f64c57581 kind:commitment -->
+- TNT Sports will stop operating NBA TV and related digital assets on 2025-10-01, ending a 17-year partnership, with the NBA taking production in-house. TNT continues as a digital content partner through Bleacher Report and House of Highlights. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/bleacher/data/docs/business/2025-06-frontofficesports-tnt-no-longer-operate-nba-tv.txt) <!-- fact:f_1df5daa12536 kind:decision -->
