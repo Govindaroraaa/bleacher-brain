@@ -1,0 +1,19 @@
+{
+  "ref": {
+    "source": "yt-bleacher",
+    "id": "watch?v=AdY5AfXs7aw"
+  },
+  "permalink": "https://www.youtube.com/watch?v=AdY5AfXs7aw",
+  "ts": "2016-07-22T17:10:44.000Z",
+  "author": "Erlang Solutions",
+  "text": "18 Months of Elixir in Production at Bleacher Report\n\nBleacher Report, a division of Turner Sports, is the second largest sport website in the world. At peak times they deliver over 1.5 billion page views per month and serve over 200,000 concurrent requests to their mobile apps alone.\n\nDave Marks, Sr. Director of Engineering, and Ben Marx, Lead Engineer they review the how and why of porting Bleacher Report's most critical apps from Ruby to Elixir. They'll highlight the initial challenges of adopting a young and unfamiliar language through the benefits realised having run Elixir in production for the last year and a half.",
+  "meta": {
+    "platform": "youtube",
+    "order": "2016-07-22T17:10:44.000Z#AdY5AfXs7aw",
+    "url": "https://www.youtube.com/watch?v=AdY5AfXs7aw",
+    "channel": "Erlang Solutions",
+    "channelId": "UCKrD_GYN3iDpG_uMmADPzJQ",
+    "views": 9131,
+    "durationSec": 4053
+  }
+}
